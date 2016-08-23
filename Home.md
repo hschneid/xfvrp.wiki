@@ -24,6 +24,7 @@ Additional topics are the useage and maintainability of the API like
 
 Here is a very simple example for solving an instance with one depot, two customers with eucledian distances with a construction heuristic.
 
+```java
     XFVRP v = new XFVRP();
     // Set a distance and time metric between nodes
     v.setMetric(new EucledianMetric());
@@ -40,7 +41,7 @@ Here is a very simple example for solving an instance with one depot, two custom
     v.executeRoutePlanning();
     // Get the report with the resulting routes
     Report rep = v.getReport();
-
+```
 
 
 
