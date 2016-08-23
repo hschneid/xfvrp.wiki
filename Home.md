@@ -43,5 +43,5 @@ Here is a very simple example for solving an instance with one depot, two custom
     Report rep = v.getReport();
 ```
 
-
+The important classes to learn are [[XFVRP | XFVRP_class]] and [[Report]]. Have a closer look to these.
 
