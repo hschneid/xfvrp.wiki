@@ -3,7 +3,7 @@
 There are alot of solvers for the Vehicle Routing Problem (VRP) on github. Some are good at certain features and others are capable but extremly complex.
 
 xfvrp is a free and easy solver for Rich Vehicle Routing Problems like
-    - Multi capacities
+    * Multi capacities
     * Multi time windows
     * Multi depots
     * Heterogeneous fleet
