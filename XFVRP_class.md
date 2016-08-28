@@ -52,5 +52,15 @@ All setting methods return themselves, so there is a fast and clean writting of 
 
 ## Execution
 
+There is no default [[Optimization heuristic]] setup in XFRP yet (is a TO DO). So a it is necessary to choose heuristics to solve the Vehicle Routing Problem. The enum [[XFVRPOptType]] lists all chooseable heuristics. 
+
+```java
+    // Neighborhood search with relocating single customer nodes
+    xfvrp.addOptType(XFVRPOptType.RELOCATE);
+    // 
+    xfvrp.addOptType(XFVRPOptType.OPT3);
+```
+Each heuristic can be stand A good choise could be like this code snippet:
+
 ## Result
 
