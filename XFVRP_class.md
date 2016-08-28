@@ -16,9 +16,38 @@ Most of the planning parameters are related to vehicle types (i.e. capacity, rou
 
 The data input for XFVRP starts with ordering of a new input data object at the XFVRP class:
 
-''' [java]
-'''
+```java
+    DepotData depot = xfvrp.addDepot();
+    CustomerData customer = xfvrp.addCustomer();
+    ReplenishData replenishment = xfvrp.addReplenishment();
+    VehicleData vehicle = xfvrp.addVehicle();
+```
 
+Afterwards the input data objects offer a lot of setting methods to bring data into the XFVRP. Data can be overwritten by calling a method twice. A closing or finishing method is not necessary. All data are instantly written. The order of calling setting methods is irrelevant.
+
+```java
+    depot.setExternID("NAME OF DEPOT");
+    depot.setXlong(10);
+    customer.setDemand(500.5f);
+    customer.setOpen1(123);
+    replenishment.setTimeWindow(123, 556);
+    replenishment.setExternID("NAME OF REPLENISHMENT");
+    vehicle.setCapacity(new float[]{1000f});
+    vehicle.setMaxRouteDuration(145);
+```
+
+All setting methods return themselves, so there is a fast and clean writting of code for this.
+
+```java
+    // New depot
+    xfvrp.addDepot().setExternID("NAME OF DEPOT").setXlong(10);
+    // New customer
+    xfvrp.addCustomer().setDemand(500.5f).setOpen1(123);
+    // New replenishment
+    xfvrp.addReplenishment().setTimeWindow(123, 556).setExternID("NAME OF REPLENISHMENT");
+    // New vehicle type
+    xfvrp.addVehicle().setCapacity(new float[]{1000f}).setMaxRouteDuration(145);
+```
 ## Parameter
 
 ## Execution
